@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudIceTask2", "CloudIceTask2.csproj", "{CAEF13FB-0B54-41C5-AABB-CEF9417472BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CAEF13FB-0B54-41C5-AABB-CEF9417472BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAEF13FB-0B54-41C5-AABB-CEF9417472BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAEF13FB-0B54-41C5-AABB-CEF9417472BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAEF13FB-0B54-41C5-AABB-CEF9417472BC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1F69E0A8-DD5E-4D19-AAD7-4E9F4C6A936F}
+	EndGlobalSection
+EndGlobal
